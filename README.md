@@ -1,5 +1,7 @@
 # Neon 808 · Crowd Lab
 
+[Play Neon 808 on GitHub Pages](https://switch-900.github.io/cyborgs/)
+
 A mobile WebGL 2 test world featuring MrE’s 808 Bitcoin Cyborgs. The player and all walking cyborgs have empty hands. The game runs entirely in your browser.
 
 ## Test your phone
@@ -14,4 +16,4 @@ On touch screens use the stick, Run and Jump. Drag to orbit and tap the portrait
 
 ## Hosting
 
-The self-contained game lives in docs/index.html. GitHub Pages can serve it directly from the docs folder on main. Three.js license text is included in the HTML. Artwork and character designs are attributed to MrE.
+The self-contained game lives in docs/index.html. GitHub Pages serves the root of the gh-pages branch. To publish an update, copy the contents of docs on main to the root of gh-pages and push that branch. Three.js license text is included in the HTML. Artwork and character designs are attributed to MrE.
