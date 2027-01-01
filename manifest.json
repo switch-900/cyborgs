@@ -118,7 +118,10 @@
     "content/nx-caught": 36984,
     "content/motion": 29968,
     "content/engine-0": 278051,
-    "content/game-0": 14246,
+    "content/rapier-0": 360000,
+    "content/rapier-1": 360000,
+    "content/rapier-2": 40856,
+    "content/game-0": 47145,
     "content/crowd-0": 360000,
     "content/crowd-1": 360000,
     "content/crowd-2": 360000,
@@ -130,8 +133,8 @@
     "content/portraits-4": 360000,
     "content/portraits-5": 360000,
     "content/portraits-6": 263584,
-    "loader.js": 13005,
-    "index.html": 32178
+    "loader.js": 13528,
+    "index.html": 33807
   },
   "files": {
     "catalog": [
@@ -606,9 +609,21 @@
       null,
       "0c9df39ec36340368d5ccb1f75412b997594ec6a07155a2a3ca170ac69c92725"
     ],
+    "rapier-0": [
+      null,
+      "4b8e7d78b0dcb8dc5ea0008148a5f127109df0a4c28530bbab3b5e8731ab46aa"
+    ],
+    "rapier-1": [
+      null,
+      "203149686a6906e74c8cd2a9a2f2c706a03ec66089f40fe8e91b5cf541b5f52b"
+    ],
+    "rapier-2": [
+      null,
+      "8b6bee6f6aa4090c18c1df5e89c45b1a84aeef61044793fd0553f87c74445975"
+    ],
     "game-0": [
       null,
-      "d326a8287f7c59db9d1a3057cfb51c98edd7e622955dc49a8f342d1fc57292cd"
+      "bc87545444c10eb4ee3e33cbf9ca3fe968a073dd1ae582046d4e2336df7d68d5"
     ],
     "crowd-0": [
       null,
@@ -658,6 +673,11 @@
   "groups": {
     "engine": [
       "engine-0"
+    ],
+    "rapier": [
+      "rapier-0",
+      "rapier-1",
+      "rapier-2"
     ],
     "game": [
       "game-0"
